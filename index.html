@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Yossef Yahya - مطور مواقع ويب وتطبيقات أندرويد">
+    <meta name="theme-color" content="#0a0a0f">
+    <title>Yossef Yahya | مطور مواقع وتطبيقات</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Cursor glow (desktop only) -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Mobile menu overlay -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Y<span class="logo-dot">.</span>Y</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="#about" data-ar="نبذة عني" data-en="About">نبذة عني</a></li>
+                <li><a href="#services" data-ar="خدماتي" data-en="Services">خدماتي</a></li>
+                <li><a href="#portfolio" data-ar="أعمالي" data-en="Portfolio">أعمالي</a></li>
+                <li><a href="#contact" data-ar="تواصل معي" data-en="Contact">تواصل معي</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" title="Switch Language">EN</button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <div class="hero-tag" data-ar="مرحباً، أنا" data-en="Hello, I'm">مرحباً، أنا</div>
+            <h1 class="hero-name">
+                <span class="name-line" data-ar="يوسف يحيى" data-en="Yossef Yahya">يوسف يحيى</span>
+            </h1>
+            <div class="hero-title-wrapper">
+                <span class="hero-title" id="typedText"></span>
+                <span class="typed-cursor">|</span>
+            </div>
+            <p class="hero-desc" data-ar="أصمم وأبرمج مواقع ويب وتطبيقات أندرويد بأفكار مبتكرة وتجربة مستخدم استثنائية" data-en="I design and develop websites & Android apps with innovative ideas and exceptional user experience">أصمم وأبرمج مواقع ويب وتطبيقات أندرويد بأفكار مبتكرة وتجربة مستخدم استثنائية</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary" data-ar="شاهد أعمالي" data-en="View My Work">شاهد أعمالي</a>
+                <a href="#contact" class="btn btn-outline" data-ar="تواصل معي" data-en="Contact Me">تواصل معي</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label" data-ar="مشروع مكتمل" data-en="Projects Done">مشروع مكتمل</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label" data-ar="عميل سعيد" data-en="Happy Clients">عميل سعيد</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label" data-ar="سنوات خبرة" data-en="Years Experience">سنوات خبرة</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-ar="تعرف عليّ" data-en="Get to Know Me">تعرف عليّ</span>
+                <h2 class="section-title" data-ar="نبذة عني" data-en="About Me">نبذة عني</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-placeholder">
+                            <img src="profile.jpg" alt="Yossef Yahya" loading="lazy">
+                        </div>
+                        <div class="about-img-border"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="about-text" data-ar="أنا يوسف يحيى، مطور مواقع ويب وتطبيقات أندرويد. شغوف بتحويل الأفكار إلى منتجات رقمية حقيقية تخدم الناس وتحقق أهداف العملاء. أؤمن إن التصميم الجيد مع البرمجة القوية هما المفتاح لأي مشروع ناجح." data-en="I'm Yossef Yahya, a web and Android developer. Passionate about turning ideas into real digital products that serve people and achieve client goals. I believe great design combined with solid code is the key to any successful project.">أنا يوسف يحيى، مطور مواقع ويب وتطبيقات أندرويد. شغوف بتحويل الأفكار إلى منتجات رقمية حقيقية تخدم الناس وتحقق أهداف العملاء. أؤمن إن التصميم الجيد مع البرمجة القوية هما المفتاح لأي مشروع ناجح.</p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label" data-ar="الاسم" data-en="Name">الاسم</span>
+                            <span class="info-value" data-ar="يوسف يحيى" data-en="Yossef Yahya">يوسف يحيى</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-ar="التخصص" data-en="Specialty">التخصص</span>
+                            <span class="info-value" data-ar="مطور ويب وأندرويد" data-en="Web & Android Developer">مطور ويب وأندرويد</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-ar="الإيميل" data-en="Email">الإيميل</span>
+                            <span class="info-value">yossefcobra@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-ar="متاح للعمل" data-en="Available">متاح للعمل</span>
+                            <span class="info-value available" data-ar="نعم" data-en="Yes">نعم</span>
+                        </div>
+                    </div>
+                    <div class="skills-section">
+                        <h3 class="skills-title" data-ar="المهارات" data-en="Skills">المهارات</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">HTML / CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Kotlin</span>
+                            <span class="skill-tag">Android Studio</span>
+                            <span class="skill-tag">Firebase</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-ar="ماذا أقدم" data-en="What I Offer">ماذا أقدم</span>
+                <h2 class="section-title" data-ar="خدماتي" data-en="My Services">خدماتي</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3 class="service-title" data-ar="تطوير مواقع الويب" data-en="Web Development">تطوير مواقع الويب</h3>
+                    <p class="service-desc" data-ar="تصميم وبرمجة مواقع ويب عصرية ومتجاوبة مع جميع الأجهزة بأحدث التقنيات" data-en="Design and develop modern, responsive websites compatible with all devices using latest technologies">تصميم وبرمجة مواقع ويب عصرية ومتجاوبة مع جميع الأجهزة بأحدث التقنيات</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3 class="service-title" data-ar="تطبيقات أندرويد" data-en="Android Apps">تطبيقات أندرويد</h3>
+                    <p class="service-desc" data-ar="بناء تطبيقات أندرويد احترافية بتجربة مستخدم سلسة وأداء عالي" data-en="Build professional Android applications with smooth UX and high performance">بناء تطبيقات أندرويد احترافية بتجربة مستخدم سلسة وأداء عالي</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3 class="service-title" data-ar="تصميم واجهات" data-en="UI/UX Design">تصميم واجهات</h3>
+                    <p class="service-desc" data-ar="تصميم واجهات مستخدم جذابة وسهلة الاستخدام تحقق أفضل تجربة للمستخدم" data-en="Design attractive, user-friendly interfaces that deliver the best user experience">تصميم واجهات مستخدم جذابة وسهلة الاستخدام تحقق أفضل تجربة للمستخدم</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3 class="service-title" data-ar="باك اند وقواعد بيانات" data-en="Backend & Databases">باك اند وقواعد بيانات</h3>
+                    <p class="service-desc" data-ar="بناء أنظمة خلفية قوية وآمنة مع قواعد بيانات متقدمة وAPIs احترافية" data-en="Build robust, secure backend systems with advanced databases and professional APIs">بناء أنظمة خلفية قوية وآمنة مع قواعد بيانات متقدمة وAPIs احترافية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-ar="أحدث الأعمال" data-en="Latest Work">أحدث الأعمال</span>
+                <h2 class="section-title" data-ar="أعمالي" data-en="My Portfolio">أعمالي</h2>
+            </div>
+            <div class="portfolio-showcase">
+                <div class="portfolio-card-main">
+                    <div class="portfolio-preview">
+                        <div class="portfolio-preview-bg">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <div class="portfolio-preview-overlay">
+                            <a href="https://almostafagold.com" target="_blank" class="portfolio-preview-btn">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span data-ar="زيارة الموقع" data-en="Visit Website">زيارة الموقع</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-details">
+                        <div class="portfolio-details-top">
+                            <span class="portfolio-badge" data-ar="موقع ويب" data-en="Website">موقع ويب</span>
+                            <h3>Al Mostafa Gold - المصطفى للذهب</h3>
+                            <p data-ar="موقع متكامل لمحل ذهب يعرض أسعار الذهب لحظياً، حاسبة زكاة، معرض مجوهرات، ونظام تواصل مع العملاء. المحل موجود في المطرية بالقاهرة ويعمل من سنة 1995." data-en="Full-featured gold shop website with live gold prices, Zakat calculator, jewelry gallery, and customer contact system. The shop is located in Al-Matareya, Cairo, operating since 1995.">موقع متكامل لمحل ذهب يعرض أسعار الذهب لحظياً، حاسبة زكاة، معرض مجوهرات، ونظام تواصل مع العملاء. المحل موجود في المطرية بالقاهرة ويعمل من سنة 1995.</p>
+                        </div>
+                        <div class="portfolio-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                        </div>
+                        <a href="https://almostafagold.com" target="_blank" class="portfolio-link-btn">
+                            <span data-ar="زيارة الموقع" data-en="Visit Website">زيارة الموقع</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <p class="portfolio-note" data-ar="المزيد من الأعمال قريباً..." data-en="More projects coming soon...">المزيد من الأعمال قريباً...</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span>
+                <h2 class="section-title" data-ar="تواصل معي" data-en="Contact Me">تواصل معي</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 data-ar="دعنا نعمل معاً" data-en="Let's Work Together">دعنا نعمل معاً</h3>
+                    <p data-ar="عندك فكرة مشروع؟ تواصل معي وخلينا نحولها لواقع!" data-en="Got a project idea? Reach out and let's make it real!">عندك فكرة مشروع؟ تواصل معي وخلينا نحولها لواقع!</p>
+                    <div class="contact-methods">
+                        <a href="mailto:yossefcobra@gmail.com" class="contact-method">
+                            <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="method-label" data-ar="الإيميل" data-en="Email">الإيميل</span>
+                                <span class="method-value">yossefcobra@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/201097546220" target="_blank" class="contact-method">
+                            <div class="method-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div>
+                                <span class="method-label" data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+                                <span class="method-value">01097546220</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Joe7Elite" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/yossef-leader-1b5b55321/" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/yossef.yahya2" target="_blank" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name" data-ar="الاسم" data-en="Name">الاسم</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email" data-ar="الإيميل" data-en="Email">الإيميل</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" required placeholder=" ">
+                        <label for="subject" data-ar="الموضوع" data-en="Subject">الموضوع</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder=" "></textarea>
+                        <label for="message" data-ar="الرسالة" data-en="Message">الرسالة</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span data-ar="أرسل الرسالة" data-en="Send Message">أرسل الرسالة</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#home" class="logo">Y<span class="logo-dot">.</span>Y</a>
+                <p>Created by Eng/Yossef Yahya</p>
+                <p class="footer-copy">&copy; 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
